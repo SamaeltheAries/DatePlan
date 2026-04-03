@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Date Plan</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Options Page -->
+  <div class="page active" id="optionsPage">
+    <h1>Choose Our Date Plan <3</h1>
+    <p class="intro-text">I know you do not always like choosing between things, but I really want to know what you would enjoy too.
+      </p>
+      <p class="intro-text">So I made two little date plans for us and you can pick the one you like more. 💕</p>
+    <button onclick="showPlan(1)">Option 1: Arcade, Cafe, Cinema</button>
+    <button onclick="showPlan(2)">Option 2: Arcade, Photo Booth, Restaurant, Cinema</button>
+  </div>
+
+  <!-- Option 1 Pages -->
+  <div class="page" id="page1">
+    <h2>Alibaba Pansoedan 🎮</h2>
+    <p class="intro-text">10:45 AM - 11:15 AM</p>
+    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRR_tTrgjYOR_E1bfYbJoQcpHGxltzikcSmdiEfAfx_JV5PuwdkW-UD6b3S&s=10" >
+    <button onclick="nextPage('page2')">Next</button>
+  </div>
+
+  <div class="page" id="page2">
+    <h2>Pansoedan Art Cafe ☕</h2>
+    <p class="intro-text">11:15 AM - 12:15 PM</p>
+    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTsgCzQp4mgcnXpvvVmCJLlwkhcHMriPATvsCEKMOYKguy2VBdTQfvyhxca&s=10" >
+    <button onclick="nextPage('page3')">Next</button>
+  </div>
+
+  <div class="page" id="page3">
+    <h2>Cinema 🍿</h2>
+    <p class="intro-text"> 1:30 PM - 3:30 PM</p>
+    <img src="https://www.gscmovies.com.my/wp-content/uploads/2026/01/PN5-TP-SocialMedia-2160x2700-1.jpg" alt="Pee Nak 5">
+    <button onclick="backToOptions()">Back to Options</button>
+  </div>
+
+  <!-- Option 2 Pages -->
+  <div class="page" id="page1b">
+    <h2>Alibaba JC 🎮</h2>
+    <p class="intro-text">10:45 AM - 11:05 AM</p>
+    <img src="https://alibabaamusement.com/wp-content/uploads/2020/09/A7-1-1.jpg.webp" alt="Arcade">
+    <button onclick="nextPage('page2b')">Next</button>
+  </div>
+
+  <div class="page" id="page2b">
+    <h2>Photo Booth 📸</h2>
+<p class="intro-text">11:05 AM - 11:30 AM</p>
+    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTtBhoXola56dEUgg3vNZFUxROqkBgJraHc-22wsjUyluYE74gko8pmp9E&s=10" alt="Photo Booth">
+    <button onclick="nextPage('page3b')">Next</button>
+  </div>
+
+  <div class="page" id="page3b">
+    <h2>Food Court (JC) 🍽️</h2>
+    <p class="intro-text">11:30 AM - 12:30 PM</p>
+    <img src="https://media-cdn.tripadvisor.com/media/photo-s/12/51/36/eb/the-food-court-is-big.jpg" alt="Restaurant">
+    <button onclick="nextPage('page4b')">Next</button>
+  </div>
+
+  <div class="page" id="page4b">
+    <h2>Cinema 🎬</h2>
+    <p class="intro-text">1:30 PM - 3:30 PM</p>
+    <img src="https://www.gscmovies.com.my/wp-content/uploads/2026/01/PN5-TP-SocialMedia-2160x2700-1.jpg" alt="Cinema">
+    <button onclick="backToOptions()">Back to Options</button>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
